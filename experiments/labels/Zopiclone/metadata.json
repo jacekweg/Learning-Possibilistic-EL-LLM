@@ -1,0 +1,15 @@
+{
+  "dataset": "Zopiclone",
+  "admitted_sha256": "fc2b44b6427777e6619484be1499052fd18d4a9321877cab479cfccef48f90f3",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 52736,
+    "entailed": 1793,
+    "pool_sha256": "373383fe61d4dfd96c34a7cbbb497febe019d4e0ec9a1ee01965affca90de9d0",
+    "positive_ids_sha256": "37d0aa8aaabb076a9d53cf705cfda8263bbeee6eac552678830e54803ac18f6c"
+  },
+  "reconstruction": {
+    "rows": 89600,
+    "pool_sha256": "66f26dc2707c4c30682d2145192558899804c8d8b3107e9c27e56b868dc6e118"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "Zuccini",
+  "admitted_sha256": "e0b0a91b91990c65e057e9500a349a9e4e8e561a4f0e2b9f0bb41cc673a68e02",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 41382,
+    "entailed": 1881,
+    "pool_sha256": "4de1a4541dcb6e2e6c3e84f5482d343537a9567de6ca54660c3803d9b1d8ac3c",
+    "positive_ids_sha256": "f3451af39626ccc437e47730c7f4b51f43752453d0647cf3ccdfa3e3e17f3f07"
+  },
+  "reconstruction": {
+    "rows": 65340,
+    "pool_sha256": "71501d198ae11d83f59ad8eb5aa74e169b180e88136b7361b25efe0c36bcd104"
+  }
+}

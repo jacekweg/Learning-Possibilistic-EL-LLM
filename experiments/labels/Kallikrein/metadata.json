@@ -1,0 +1,15 @@
+{
+  "dataset": "Kallikrein",
+  "admitted_sha256": "71a875ef71f26de749f546499114abecaa750339e9b763bc4bde23b979b5c6d2",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 5994,
+    "entailed": 605,
+    "pool_sha256": "161640d5f343196a9b0745f2022955f6c8eb438967400b95874b367c6c568dc8",
+    "positive_ids_sha256": "39ea9d37d11bca94bdcf9958c4f495fa0258790d05b5f395e792f2460ae3911f"
+  },
+  "reconstruction": {
+    "rows": 9234,
+    "pool_sha256": "70adbf6a63e99c9e67ef93514074f4df2ea4cc5dd22ca9987e7ea529fedc449f"
+  }
+}

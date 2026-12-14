@@ -1,0 +1,1151 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="file:/Users/matteomagnini/Documents/repositories/technologies/ExactLearner/src/main/resources/ontologies/galen.owlConeOfTissue.owl#"
+     xml:base="file:/Users/matteomagnini/Documents/repositories/technologies/ExactLearner/src/main/resources/ontologies/galen.owlConeOfTissue.owl"
+     xmlns:ns3="http://data.bioontology.org/metadata/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="file:/Users/matteomagnini/Documents/repositories/technologies/ExactLearner/src/main/resources/ontologies/galen.owlConeOfTissue.owl"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://data.bioontology.org/metadata/prefixIRI -->
+
+
+    <owl:AnnotationProperty rdf:about="http://data.bioontology.org/metadata/prefixIRI"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Attribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#Attribute">
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseAttribute"/>
+        <rdfs:label>Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#ConstructiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#ConstructiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#DomainAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseConstructiveAttribute"/>
+        <rdfs:label>Constructive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#DomainAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#DomainAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#Attribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseDomainAttribute"/>
+        <rdfs:label>Domain Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#FeatureStateAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#FeatureStateAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#ModifierAttribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#isNonCausallyLinkedTo"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseFeatureStateAttribute"/>
+        <rdfs:label>Feature State Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#HasDivision -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#HasDivision">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralPartitiveAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#IsDivisionOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>Has Division</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseAttribute">
+        <rdfs:label>Inverse Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseConstructiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseConstructiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseDomainAttribute"/>
+        <rdfs:label>Inverse Constructive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseDomainAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseDomainAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseAttribute"/>
+        <rdfs:label>Inverse Domain Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseFeatureStateAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseFeatureStateAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseModifierAttribute"/>
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#hasNonCausalLinkTo"/>
+        <rdfs:label>Inverse Feature State Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseLocativeAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseLocativeAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseConstructiveAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#LocativeAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>Inverse Locative Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseModifierAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseModifierAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseDomainAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#ModifierAttribute"/>
+        <rdfs:label>Inverse Modifier Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InversePartitiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InversePartitiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#ConstructiveAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#PartitiveAttribute"/>
+        <rdfs:label>Inverse Partitive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseStatusAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseStatusAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseModifierAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#StatusAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>Inverse Status Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseStructuralAppearanceModifier -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseStructuralAppearanceModifier">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseStructuralModifierAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralAppearanceModifier"/>
+        <rdfs:label>Inverse Structural Appearance Modifier</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseStructuralModifierAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseStructuralModifierAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#hasFeature"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralModifierAttribute"/>
+        <rdfs:label>Inverse Structural Modifier Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InverseStructuralPartitiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#InverseStructuralPartitiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InversePartitiveAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralPartitiveAttribute"/>
+        <rdfs:label>Inverse Structural Partitive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#IsDivisionOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#IsDivisionOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseStructuralPartitiveAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>Is Division Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#LocativeAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#LocativeAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#ConstructiveAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:comment>Synonym: affects</rdfs:comment>
+        <rdfs:comment>Synonym: involves</rdfs:comment>
+        <rdfs:label>Locative Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#ModifierAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#ModifierAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#DomainAttribute"/>
+        <rdfs:label>Modifier Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#PartitiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#PartitiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseConstructiveAttribute"/>
+        <rdfs:label>Partitive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StatusAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#StatusAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#ModifierAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label>Status Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralAppearanceModifier -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#StructuralAppearanceModifier">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralModifierAttribute"/>
+        <rdfs:label>Structural Appearance Modifier</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralModifierAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#StructuralModifierAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#isFeatureOf"/>
+        <rdfs:label>Structural Modifier Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralPartitiveAttribute -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#StructuralPartitiveAttribute">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#PartitiveAttribute"/>
+        <rdfs:label>Structural Partitive Attribute</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasAbsoluteState -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasAbsoluteState">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#hasState"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isAbsoluteStateOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>has Absolute State</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasCountability -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasCountability">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#StatusAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isCountabilityOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label>has Countability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasFeature -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasFeature">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseFeatureStateAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isFeatureOf"/>
+        <rdfs:label>has Feature</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasNonCausalLinkTo -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasNonCausalLinkTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseLocativeAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isNonCausallyLinkedTo"/>
+        <rdfs:label>has Non Causal Link To</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasShape -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasShape">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseStructuralAppearanceModifier"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isShapeOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label>has Shape</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasSolidDivision -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasSolidDivision">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#hasSolidRegion"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidDivisionOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>has Solid Division</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasSolidRegion -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasSolidRegion">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#HasDivision"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidRegionOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>has Solid Region</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#hasState -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#hasState">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseFeatureStateAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isStateOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>has State</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isAbsoluteStateOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isAbsoluteStateOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#isStateOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>is Absolute State Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isCountabilityOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isCountabilityOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseStatusAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>is Countability Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isFeatureOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isFeatureOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#FeatureStateAttribute"/>
+        <rdfs:label>is Feature Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isNonCausallyLinkedTo -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isNonCausallyLinkedTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#LocativeAttribute"/>
+        <rdfs:comment>Synonym: nonCausallyInvolves</rdfs:comment>
+        <rdfs:label>is Non Causally Linked To</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isPairedOrUnpaired -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isPairedOrUnpaired">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#StatusAttribute"/>
+        <owl:inverseOf rdf:resource="http://www.co-ode.org/ontologies/galen#isPairedOrUnpairedOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label>is Paired Or Unpaired</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isPairedOrUnpairedOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isPairedOrUnpairedOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#InverseStatusAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>is Paired Or Unpaired Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isShapeOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isShapeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralAppearanceModifier"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>is Shape Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isSolidDivisionOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isSolidDivisionOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidRegionOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>is Solid Division Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isSolidRegionOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isSolidRegionOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#IsDivisionOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:label>is Solid Region Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#isStateOf -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.co-ode.org/ontologies/galen#isStateOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.co-ode.org/ontologies/galen#FeatureStateAttribute"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:label>is State Of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#AbsoluteShapeState -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#AbsoluteShapeState">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#ShapeState"/>
+        <ns3:prefixIRI>AbsoluteShapeState</ns3:prefixIRI>
+        <rdfs:label>Absolute Shape State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Appearance -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Appearance">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Morphology"/>
+        <ns3:prefixIRI>Appearance</ns3:prefixIRI>
+        <rdfs:label>Appearance</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Aspect -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Aspect">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#ModifierConcept"/>
+        <ns3:prefixIRI>Aspect</ns3:prefixIRI>
+        <rdfs:label>Aspect</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#BodyRegion -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#BodyRegion">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isPairedOrUnpaired"/>
+                <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#atLeastPaired"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <ns3:prefixIRI>BodyRegion</ns3:prefixIRI>
+        <rdfs:label>Body Region</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#BodyStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#OrganicSolidStructure"/>
+        <ns3:prefixIRI>BodyStructure</ns3:prefixIRI>
+        <rdfs:label>Body Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#BodyStructureByFeature -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructureByFeature">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasFeature"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#Feature"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+        <ns3:prefixIRI>BodyStructureByFeature</ns3:prefixIRI>
+        <rdfs:label>Body Structure By Feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#BodyStructureByShape -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructureByShape">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasFeature"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#Shape"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+        <ns3:prefixIRI>BodyStructureByShape</ns3:prefixIRI>
+        <rdfs:label>Body Structure By Shape</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#ConeOfTissue -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#ConeOfTissue">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#InternalRegion"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasShape"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#Shape"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasAbsoluteState"/>
+                                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#conical"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#InternalRegion"/>
+        <ns3:prefixIRI>ConeOfTissue</ns3:prefixIRI>
+        <rdfs:label>Cone Of Tissue</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#CountabilityStatus -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#CountabilityStatus">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralStatus"/>
+        <ns3:prefixIRI>CountabilityStatus</ns3:prefixIRI>
+        <rdfs:label>Countability Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#DiscreteStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#DiscreteStructure">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#GeneralisedStructure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasCountability"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#discrete"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#GeneralisedStructure"/>
+        <ns3:prefixIRI>DiscreteStructure</ns3:prefixIRI>
+        <rdfs:label>Discrete Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#DomainCategory -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#DomainCategory">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#TopCategory"/>
+        <ns3:prefixIRI>DomainCategory</ns3:prefixIRI>
+        <rdfs:label>Domain Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Feature -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Feature">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Aspect"/>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Phenomenon"/>
+        <ns3:prefixIRI>Feature</ns3:prefixIRI>
+        <rdfs:label>Feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#GeneralisedStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#GeneralisedStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Phenomenon"/>
+        <ns3:prefixIRI>GeneralisedStructure</ns3:prefixIRI>
+        <rdfs:label>Generalised Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InternalRegion -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#InternalRegion">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#BodyRegion"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidDivisionOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyRegion"/>
+        <ns3:prefixIRI>InternalRegion</ns3:prefixIRI>
+        <rdfs:label>Internal Region</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#InternalRegionOfSolid -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#InternalRegionOfSolid">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidDivisionOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#SolidStructure"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+        <ns3:prefixIRI>InternalRegionOfSolid</ns3:prefixIRI>
+        <rdfs:label>Internal Region Of Solid</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#ModifierConcept -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#ModifierConcept">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#DomainCategory"/>
+        <ns3:prefixIRI>ModifierConcept</ns3:prefixIRI>
+        <rdfs:label>Modifier Concept</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Morphology -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Morphology">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralFeature"/>
+        <ns3:prefixIRI>Morphology</ns3:prefixIRI>
+        <rdfs:label>Morphology</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#MorphologyState -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#MorphologyState">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralState"/>
+        <ns3:prefixIRI>MorphologyState</ns3:prefixIRI>
+        <rdfs:label>Morphology State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#OrganicSolidStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#OrganicSolidStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SolidStructure"/>
+        <ns3:prefixIRI>OrganicSolidStructure</ns3:prefixIRI>
+        <rdfs:label>Organic Solid Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#PairedOrUnpairedStatus -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#PairedOrUnpairedStatus">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#StructuralStatus"/>
+        <ns3:prefixIRI>PairedOrUnpairedStatus</ns3:prefixIRI>
+        <rdfs:label>Paired Or Unpaired Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#PartOfBodyStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#PartOfBodyStructure">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#IsDivisionOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+        <ns3:prefixIRI>PartOfBodyStructure</ns3:prefixIRI>
+        <rdfs:label>Part Of Body Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Phenomenon -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Phenomenon">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#DomainCategory"/>
+        <ns3:prefixIRI>Phenomenon</ns3:prefixIRI>
+        <rdfs:label>Phenomenon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#PhysicalStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#PhysicalStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#GeneralisedStructure"/>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SubstanceOrPhysicalStructure"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#hasCountability"/>
+                <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#discrete"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <ns3:prefixIRI>PhysicalStructure</ns3:prefixIRI>
+        <rdfs:label>Physical Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#PropertyOfPhenomenon -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#PropertyOfPhenomenon">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#Feature"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isFeatureOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#Phenomenon"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Feature"/>
+        <ns3:prefixIRI>PropertyOfPhenomenon</ns3:prefixIRI>
+        <rdfs:label>Property Of Phenomenon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Shape -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Shape">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Appearance"/>
+        <ns3:prefixIRI>Shape</ns3:prefixIRI>
+        <rdfs:label>Shape</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#ShapeState -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#ShapeState">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#MorphologyState"/>
+        <ns3:prefixIRI>ShapeState</ns3:prefixIRI>
+        <rdfs:label>Shape State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#SolidPartOfBodyStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#SolidPartOfBodyStructure">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isSolidDivisionOf"/>
+                        <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#BodyStructure"/>
+        <ns3:prefixIRI>SolidPartOfBodyStructure</ns3:prefixIRI>
+        <rdfs:label>Solid Part Of Body Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#SolidRegion -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#SolidRegion">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SolidStructure"/>
+        <ns3:prefixIRI>SolidRegion</ns3:prefixIRI>
+        <rdfs:label>Solid Region</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#SolidStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#SolidStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#PhysicalStructure"/>
+        <ns3:prefixIRI>SolidStructure</ns3:prefixIRI>
+        <rdfs:label>Solid Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#State -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#State">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#StateOrQuantity"/>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SymbolicValueType"/>
+        <ns3:prefixIRI>State</ns3:prefixIRI>
+        <rdfs:label>State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StateOrQuantity -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#StateOrQuantity">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Aspect"/>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Phenomenon"/>
+        <ns3:prefixIRI>StateOrQuantity</ns3:prefixIRI>
+        <rdfs:label>State Or Quantity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#Status -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#Status">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Aspect"/>
+        <ns3:prefixIRI>Status</ns3:prefixIRI>
+        <rdfs:label>Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralFeature -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#StructuralFeature">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Feature"/>
+        <ns3:prefixIRI>StructuralFeature</ns3:prefixIRI>
+        <rdfs:label>Structural Feature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralState -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#StructuralState">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#State"/>
+        <ns3:prefixIRI>StructuralState</ns3:prefixIRI>
+        <rdfs:label>Structural State</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#StructuralStatus -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#StructuralStatus">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Status"/>
+        <ns3:prefixIRI>StructuralStatus</ns3:prefixIRI>
+        <rdfs:label>Structural Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#SubstanceOrPhysicalStructure -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#SubstanceOrPhysicalStructure">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#Phenomenon"/>
+        <ns3:prefixIRI>SubstanceOrPhysicalStructure</ns3:prefixIRI>
+        <rdfs:label>Substance Or Physical Structure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#SymbolicValueType -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#SymbolicValueType">
+        <ns3:prefixIRI>SymbolicValueType</ns3:prefixIRI>
+        <rdfs:label>Symbolic Value Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#TopCategory -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#TopCategory">
+        <ns3:prefixIRI>TopCategory</ns3:prefixIRI>
+        <rdfs:label>Top Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#atLeastPaired -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#atLeastPaired">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#PairedOrUnpairedStatus"/>
+        <ns3:prefixIRI>atLeastPaired</ns3:prefixIRI>
+        <rdfs:label>at Least Paired</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#conical -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#conical">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#solidShape"/>
+        <ns3:prefixIRI>conical</ns3:prefixIRI>
+        <rdfs:label>conical</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#discrete -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#discrete">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#CountabilityStatus"/>
+        <ns3:prefixIRI>discrete</ns3:prefixIRI>
+        <rdfs:label>discrete</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.co-ode.org/ontologies/galen#solidShape -->
+
+
+    <owl:Class rdf:about="http://www.co-ode.org/ontologies/galen#solidShape">
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#AbsoluteShapeState"/>
+        <ns3:prefixIRI>solidShape</ns3:prefixIRI>
+        <rdfs:label>solid Shape</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#IsDivisionOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#SolidStructure"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.co-ode.org/ontologies/galen#SolidRegion"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#IsDivisionOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#SolidStructure"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.co-ode.org/ontologies/galen#isPairedOrUnpaired"/>
+                <owl:someValuesFrom rdf:resource="http://www.co-ode.org/ontologies/galen#atLeastPaired"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.20) https://github.com/owlcs/owlapi/ -->
+
+

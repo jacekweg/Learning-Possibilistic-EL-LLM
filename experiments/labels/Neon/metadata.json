@@ -1,0 +1,15 @@
+{
+  "dataset": "Neon",
+  "admitted_sha256": "497c14b8ae1d5b1684ed4e8f2b0a8c1819e55cdb307a4079153fae6da094cd87",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 4480,
+    "entailed": 415,
+    "pool_sha256": "f53ccc97c12be96666a1c7d9b9cb8a2953dc7a2f4154381fcd77869bed5abb9a",
+    "positive_ids_sha256": "2f6909fad69009792694c76d30f2a4eeb318a12850e9b7e9476f70081d3ff814"
+  },
+  "reconstruction": {
+    "rows": 7040,
+    "pool_sha256": "797566504448320f914069e1ca9e30870fc6001d76df63d7121ac63b65329da5"
+  }
+}

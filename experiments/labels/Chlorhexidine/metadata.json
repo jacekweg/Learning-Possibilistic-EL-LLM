@@ -1,0 +1,15 @@
+{
+  "dataset": "Chlorhexidine",
+  "admitted_sha256": "8312b3e48542810fd000fb8b71c44c7496c36524d76fb701e2b48e60416c543d",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 13225,
+    "entailed": 802,
+    "pool_sha256": "87e3dc86cb0571027a9b757252bdb9e055de671afdb1bec3a373d127f2d24083",
+    "positive_ids_sha256": "0ade631734449a5e7fa135f5d807ec9c2a523e528d60c50cef142c7b44e4bc32"
+  },
+  "reconstruction": {
+    "rows": 20631,
+    "pool_sha256": "12f52f5f9ab64f903afd59b943a483a5b24ffed011af3714c0fb6b0487e214d4"
+  }
+}

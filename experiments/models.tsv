@@ -1,0 +1,6 @@
+model_key	display_name	model_family	hub_id	revision
+qwen3_8b	Qwen3-8B	qwen	Qwen/Qwen3-8B	b968826d9c46dd6066d109eabc6255188de91218
+qwen3_32b	Qwen3-32B	qwen	Qwen/Qwen3-32B	9216db5781bf21249d130ec9da846c4624c16137
+llama_3_1_8b_instruct	Llama-3.1-8B	llama	meta-llama/Llama-3.1-8B-Instruct	0e9e39f249a16976918f6564b8830bc894c89659
+gemma_3_12b_it	Gemma-3-12B	gemma	google/gemma-3-12b-it	96b6f1eccf38110c56df3a15bffe176da04bfd80
+gemma_3_27b_it	Gemma-3-27B	gemma	google/gemma-3-27b-it	005ad3404e59d6023443cb575daa05336842228a

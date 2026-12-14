@@ -1,0 +1,15 @@
+{
+  "dataset": "generations",
+  "admitted_sha256": "13515275d0209ef52debf87df12f875562b777a115fe59517bc0a7b34340092a",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 4693,
+    "entailed": 154,
+    "pool_sha256": "df9dd55d182d81bba09aed26b30639d2218966841cd184b10241ee6c3e858af7",
+    "positive_ids_sha256": "a01e238e6953ed6924a50229e2daed6e6d62a7aab3218c66aa943b5d916442a2"
+  },
+  "reconstruction": {
+    "rows": 6137,
+    "pool_sha256": "c1e14b9f0c1d91e57b9e51ddb93cd1b38156a575407f8c8b025b060db97d00ba"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "BNFSection13_11",
+  "admitted_sha256": "30f84f4e5d733f89d07fa43c3a9541ea18ba8174a0d4048a808d47bedfebe62d",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 53784,
+    "entailed": 4723,
+    "pool_sha256": "7ef0e323c8c84d5bb53a61c462e02a05923272b708fab425b74c15041cdbe997",
+    "positive_ids_sha256": "63e9ea1a67f412a18c6a664373f5b80f06c7c4604dd6cdc9071d587f08a470a0"
+  },
+  "reconstruction": {
+    "rows": 84888,
+    "pool_sha256": "44092a07a3ad4263ccae419d3663f2a82ac2e38883ba61f3daaae26ad293ca32"
+  }
+}

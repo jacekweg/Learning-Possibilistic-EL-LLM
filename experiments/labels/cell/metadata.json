@@ -1,0 +1,15 @@
+{
+  "dataset": "cell",
+  "admitted_sha256": "0fbb0a4dfe6dede6c0596432fc1f31e8b76be0ffb3dd8ca21e0f3111d73a48fc",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 5082,
+    "entailed": 114,
+    "pool_sha256": "66cc8fcad41febc7bfade023a7619b2afab1a22fe5a1a68097bf00473636a297",
+    "positive_ids_sha256": "57a93d0f3bab8ee5767c6aaf14b6b4215fce1b6378921e877de6d78b09868bdb"
+  },
+  "reconstruction": {
+    "rows": 5082,
+    "pool_sha256": "633f17c0abcee8060f4ee60609a7d3910b506b243b18df949be9a581eefb8d47"
+  }
+}

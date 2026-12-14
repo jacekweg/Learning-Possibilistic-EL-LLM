@@ -1,0 +1,5 @@
+dataset,model,seed,alpha,pool,rows
+football,qwen3_8b,42,0.5,reconstruction,810
+football,qwen3_8b,42,0.5,scored,567
+Neon,qwen3_8b,42,0.5,reconstruction,7040
+Neon,qwen3_8b,42,0.5,scored,4480

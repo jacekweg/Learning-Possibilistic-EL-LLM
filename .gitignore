@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Java
+java/target/
+*.class
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+
+# Model snapshots and generated experiment outputs
+/data/
+/models/
+/logs/
+/runs/
+/runs_big
+slurm-*.out
+hf_cache/
+
+/experiments/tables/
+/experiments/reconstruction-pools
+/experiments_old/

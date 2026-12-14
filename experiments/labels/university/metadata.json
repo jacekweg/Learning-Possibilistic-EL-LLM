@@ -1,0 +1,15 @@
+{
+  "dataset": "university",
+  "admitted_sha256": "c5acf36667bc53027deeb46deaf5fd93bffa267c20a1b1e5911497a733c3808b",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 294,
+    "entailed": 15,
+    "pool_sha256": "39c2c6840b71aea528f7f2c8600b80ce483552830a29f0b4eec9a98de064baa5",
+    "positive_ids_sha256": "cc50462b4e246edd421ef0b2f87017b9e48b98fbcbee4f68a6b90b92a7d7980f"
+  },
+  "reconstruction": {
+    "rows": 441,
+    "pool_sha256": "e5271a6c5a6608991e5457597757dc4bf1d66f46fce80686f9a07dbc7281e643"
+  }
+}

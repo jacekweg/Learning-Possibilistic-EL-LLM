@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "possibilistic-el"
+version = "0.1.0"
+description = "Scoring and evaluation for possibilistic EL experiments"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pel-score = "possibilistic_el.score:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

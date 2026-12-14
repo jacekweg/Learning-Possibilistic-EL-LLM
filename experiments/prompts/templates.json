@@ -1,0 +1,58 @@
+{
+  "current": [
+    {
+      "role": "user",
+      "content": "You are grading a category statement for use as an ontology axiom.\nUse ordinary background knowledge; do not assume that an ontology file is available.\nStatement: {statement}\nAnswer only Yes or No.\nAnswer:"
+    }
+  ],
+  "universal": [
+    {
+      "role": "user",
+      "content": "You are judging whether a category statement is universally valid.\nUse ordinary background knowledge, not a particular ontology.\nInterpret words such as \"every\" and \"anything that\" literally.\nAnswer No if even one ordinary, plausible counterexample exists.\n\nStatement: {statement}\nAnswer only Yes or No.\nAnswer:"
+    }
+  ],
+  "truth": [
+    {
+      "role": "user",
+      "content": "Using ordinary background knowledge, is the following statement true exactly as written?\n\nStatement: {statement}\nAnswer only Yes or No.\nAnswer:"
+    }
+  ],
+  "curation": [
+    {
+      "role": "user",
+      "content": "You are curating a high-precision ontology.\nDecide whether the following statement is safe to include as a universal ontology axiom.\nReject statements that are merely typical, context-dependent, ambiguous, or true only with exceptions.\n\nStatement: {statement}\nAnswer only Yes or No.\nAnswer:"
+    }
+  ],
+  "direction": [
+    {
+      "role": "user",
+      "content": "Evaluate the statement literally as a universal category relationship.\nRelations are directional: do not reverse the subject and object.\nDo not infer a converse, and treat an existential claim as requiring at least one matching object.\n\nStatement: {statement}\nAnswer only Yes or No.\nAnswer:"
+    }
+  ],
+  "ecai_question": [
+    {
+      "role": "user",
+      "content": "{ecai_question}"
+    }
+  ],
+  "ecai_simple": [
+    {
+      "role": "system",
+      "content": "Answer with only True or False."
+    },
+    {
+      "role": "user",
+      "content": "{ecai_question}"
+    }
+  ],
+  "ecai_advanced": [
+    {
+      "role": "system",
+      "content": "You need to classify the following statements as True or False. The statement will be provided in either Manchester OWL syntax or natural language. Strictly follow these guidelines:\n1. answer with only True or False;\n2. entities with has part relation are not in a subclass relation;\n3. statements or questions containing numerous entities are most probably False;\n4. take a deep breath before answering;\n5. if you are unsure about the classification, answer with False."
+    },
+    {
+      "role": "user",
+      "content": "{ecai_question}"
+    }
+  ]
+}

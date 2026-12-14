@@ -1,0 +1,15 @@
+{
+  "dataset": "animals",
+  "admitted_sha256": "2117235e17f5ef89c8ccb3694cbc54e5f05e7cc382535f509ad13061eaaedeb3",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 3468,
+    "entailed": 51,
+    "pool_sha256": "8c48c6bc69deea407b659fad42fca1e5f021d6e94324e1a717738d6e5d8e75b9",
+    "positive_ids_sha256": "f20e2713abfd458cf9ad966f53f7af1d381e87633950cd3f969f30a3d371ab09"
+  },
+  "reconstruction": {
+    "rows": 4624,
+    "pool_sha256": "dd744b13b96fe8d9d284c9325c5def4ba96b2f15fd5f52ae4a4556caf1700ae1"
+  }
+}

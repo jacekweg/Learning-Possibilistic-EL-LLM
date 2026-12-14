@@ -1,0 +1,116 @@
+{
+  "upstream_repository": "https://github.com/MatteoMagnini/ExactLearner-LLM",
+  "upstream_commit": "4f1e22a7e3d2281f5ffea3152e2970952bd45577",
+  "files": [
+    {
+      "local": "animals.owl",
+      "upstream": "src/main/resources/ontologies/small/animals.owl",
+      "upstream_git_blob": "1fdf16a09d3ded265140076d1de5e717d086ecc0",
+      "sha256": "2117235e17f5ef89c8ccb3694cbc54e5f05e7cc382535f509ad13061eaaedeb3"
+    },
+    {
+      "local": "cell.owl",
+      "upstream": "src/main/resources/ontologies/small/cl.owl",
+      "upstream_git_blob": "93d84731b0fff2877f9836f34e666ada2eaba73f",
+      "sha256": "0fbb0a4dfe6dede6c0596432fc1f31e8b76be0ffb3dd8ca21e0f3111d73a48fc"
+    },
+    {
+      "local": "football.owl",
+      "upstream": "src/main/resources/ontologies/small/football.owl",
+      "upstream_git_blob": "c792d168bd070859b5f397e17f9730da186a899a",
+      "sha256": "6d2acb652696611c668ea48ed88c18cedb9a6816d62cde5930f115ed3a5c0876"
+    },
+    {
+      "local": "generations.owl",
+      "upstream": "src/main/resources/ontologies/small/generations.owl",
+      "upstream_git_blob": "494f1c091446098e7bbf9eb88e923c90564e35c9",
+      "sha256": "13515275d0209ef52debf87df12f875562b777a115fe59517bc0a7b34340092a"
+    },
+    {
+      "local": "university.owl",
+      "upstream": "src/main/resources/ontologies/small/university.owl",
+      "upstream_git_blob": "68485caae8a13dcb75804b225497355200db7fb4",
+      "sha256": "c5acf36667bc53027deeb46deaf5fd93bffa267c20a1b1e5911497a733c3808b"
+    },
+    {
+      "local": "Neon.owl",
+      "upstream": "src/main/resources/ontologies/galen/Neon.owl",
+      "upstream_git_blob": "8b05bcc402d70d781f339d8e994cf1432923e430",
+      "upstream_sha256": "c2350b744d39fd438ed37da6de40a4024e0c4abc791d0ab5cffa169beb9c83fb",
+      "sha256": "497c14b8ae1d5b1684ed4e8f2b0a8c1819e55cdb307a4079153fae6da094cd87",
+      "local_transform": "Semantics-preserving OWL 2 DL declaration repair: serialize the already class-used TopCategory entity as owl:Class instead of untyped rdf:Description."
+    },
+    {
+      "local": "Kallikrein.owl",
+      "upstream": "src/main/resources/ontologies/galen/Kallikrein.owl",
+      "upstream_git_blob": "16f4fe4d2e8ca312ee7686b1c8de567be74a91a6",
+      "upstream_sha256": "9734780af4c6049585056f814df2b5e4a64ad03a03a2701afb25bee0b6197326",
+      "sha256": "71a875ef71f26de749f546499114abecaa750339e9b763bc4bde23b979b5c6d2",
+      "local_transform": "Semantics-preserving OWL 2 DL declaration repair: serialize the already class-used TopCategory entity as owl:Class instead of untyped rdf:Description."
+    },
+    {
+      "local": "Chlorhexidine.owl",
+      "upstream": "src/main/resources/ontologies/galen/Chlorhexidine.owl",
+      "upstream_git_blob": "1b6708ab2d1fc81268b7ed84a960c55a53749bb1",
+      "sha256": "8312b3e48542810fd000fb8b71c44c7496c36524d76fb701e2b48e60416c543d",
+      "upstream_sha256": "5b8ff98d617dc7d0fed49a52b545de144e76698aee21b0b1f990c5e989440eea",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "AboveElbowJacketCast.owl",
+      "upstream": "src/main/resources/ontologies/galen/AboveElbowJacketCast.owl",
+      "upstream_git_blob": "965ccaec62cb5e029be3929d8a57e1c6e29cdfd6",
+      "sha256": "fc233147c3683cd20f86e24ee18c405622995539d363ebf03a0b67c8faf6c0f7",
+      "upstream_sha256": "e4e91dde25e2d0cf770f05fa2991ad2a106a4e659d3e6101e3dcabd9bab55287",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "ProstaglandinDrug.owl",
+      "upstream": "src/main/resources/ontologies/galen/ProstaglandinDrug.owl",
+      "upstream_git_blob": "b3b6e732293ee621b016db8ecd5266a9af664103",
+      "sha256": "6d383fdb44f370272bdfb1adc5a910ce3da09ecebacfddb78dbcd0402b5bb983",
+      "upstream_sha256": "3e26a2925c1f56cb6adf9dd21d8d21f2a8f70605dff07ee6bb8ee5ba8aab6a48",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "Zuccini.owl",
+      "upstream": "src/main/resources/ontologies/galen/Zuccini.owl",
+      "upstream_git_blob": "85b28be0b4b7f4590302f76e62d36137c65bf7ac",
+      "sha256": "e0b0a91b91990c65e057e9500a349a9e4e8e561a4f0e2b9f0bb41cc673a68e02",
+      "upstream_sha256": "ff6dbccc1d13ce5b2f4b092585b82830ad2b5d936e041fd9e86ef4894822480e",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "Zopiclone.owl",
+      "upstream": "src/main/resources/ontologies/galen/Zopiclone.owl",
+      "upstream_git_blob": "53dddd492dc25824c99fe03ccdfdb9beb3a44234",
+      "sha256": "fc2b44b6427777e6619484be1499052fd18d4a9321877cab479cfccef48f90f3",
+      "upstream_sha256": "3eeb91300978ed9b9b023cd35f5f22bec91437848e62ea4b36d3f95054e14bee",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "BNFSection13_11.owl",
+      "upstream": "src/main/resources/ontologies/galen/BNFSection13_11.owl",
+      "upstream_git_blob": "8fd2970f399efe2339675b6ae05a1ce5f216af41",
+      "sha256": "30f84f4e5d733f89d07fa43c3a9541ea18ba8174a0d4048a808d47bedfebe62d",
+      "upstream_sha256": "c3577e133e5245026e6abe6eb8195b38c7c0468116d2a451a77e7297e2194e23",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "ConeOfTissue.owl",
+      "upstream": "src/main/resources/ontologies/galen/ConeOfTissue.owl",
+      "upstream_git_blob": "9a4b87adc666ea6b8f2daab9790409befd87d922",
+      "sha256": "4fc2b7dd18edd424bb6b8ca985ae324d1128dbdce4c8a4e611395b4a6edbb22d",
+      "upstream_sha256": "8561f49a09ddee89ac4d7e25c21c55654d5efe55e2039f7908cc08195c242042",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    },
+    {
+      "local": "Pin.owl",
+      "upstream": "src/main/resources/ontologies/galen/Pin.owl",
+      "upstream_git_blob": "ea0802ab3df467477068e2d1584e5510b8a31511",
+      "sha256": "f93a61567f3339d4dff01e1772cc70344b276a97a9586b23c2f6429a5730c4cc",
+      "upstream_sha256": "a173d286a3fc661c14f979ca9000b1cb4e2a7736c04aec9c9bf6c93d96f3b868",
+      "local_transform": "OWL 2 DL declaration repair before reasoning; the logical axioms are preserved."
+    }
+  ]
+}

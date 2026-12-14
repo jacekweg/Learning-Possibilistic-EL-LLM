@@ -1,0 +1,15 @@
+{
+  "dataset": "ConeOfTissue",
+  "admitted_sha256": "4fc2b7dd18edd424bb6b8ca985ae324d1128dbdce4c8a4e611395b4a6edbb22d",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 110250,
+    "entailed": 2857,
+    "pool_sha256": "efe8766505f8fd85f16b112ca4e11619543d3e0df09c75b5f680fe3b43b4a81d",
+    "positive_ids_sha256": "f597578f5fadb39f1a325c73c8a2a2da1301b6db90cfaef863c4e65473857e91"
+  },
+  "reconstruction": {
+    "rows": 184338,
+    "pool_sha256": "03979ec6d70d6ba3dfabb77b98f27396cd13614c4b0a642aa335d94c16d750fd"
+  }
+}

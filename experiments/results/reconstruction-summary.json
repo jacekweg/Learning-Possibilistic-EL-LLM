@@ -1,0 +1,14 @@
+{
+  "completed_uncapped_layers": 675,
+  "layers": 675,
+  "max_updates": 96,
+  "max_provisional_error": 0.02737081559395609,
+  "max_cumulative_error": 0.026272243923611112,
+  "max_false_positive_mass": 0.0,
+  "missed_queries_outside_existential_right_across_both_stages": 0,
+  "model_dataset_seed_outcomes": {
+    "improved": 73,
+    "unchanged": 152,
+    "worsened": 0
+  }
+}

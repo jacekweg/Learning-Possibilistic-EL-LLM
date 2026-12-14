@@ -1,0 +1,15 @@
+{
+  "dataset": "AboveElbowJacketCast",
+  "admitted_sha256": "fc233147c3683cd20f86e24ee18c405622995539d363ebf03a0b67c8faf6c0f7",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 19683,
+    "entailed": 1462,
+    "pool_sha256": "297cb3fa7fcaab9973fe1dddd704ea422520683ec1f63e2f7c00296b5b51ebae",
+    "positive_ids_sha256": "6051dc22f819e1e9fd8b489c79c6d643e1ea7a48d3222af4819971a232631f4d"
+  },
+  "reconstruction": {
+    "rows": 29889,
+    "pool_sha256": "d6eca9919c3511b30f74b2e31ad0808ebe12a62804c1488bde42d3f05658c3ff"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "ProstaglandinDrug",
+  "admitted_sha256": "6d383fdb44f370272bdfb1adc5a910ce3da09ecebacfddb78dbcd0402b5bb983",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 23548,
+    "entailed": 1364,
+    "pool_sha256": "3c6e1eed01b4397404edfaf779f3089f87653bcc7aa9512929d06ffa4d66a9fe",
+    "positive_ids_sha256": "ad7b79a4013459bb2ca4585dbad3d4dede6106fb612c48d3f2b2113da30ecb70"
+  },
+  "reconstruction": {
+    "rows": 35322,
+    "pool_sha256": "80d49cde746b2b48051be0c5d7281cee47ef27a3043a1ea0dc5368ae9121f0bf"
+  }
+}

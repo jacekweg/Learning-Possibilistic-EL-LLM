@@ -1,0 +1,15 @@
+{
+  "dataset": "Pin",
+  "admitted_sha256": "f93a61567f3339d4dff01e1772cc70344b276a97a9586b23c2f6429a5730c4cc",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 112789,
+    "entailed": 2787,
+    "pool_sha256": "a8be9673052253d5a5f92072aeb01b3072ee69c00b68f63acc76504d0d4868c3",
+    "positive_ids_sha256": "298370b2f6afabb543a7b0cf12aaa5491c5f218e650904a8d75acf272e1c1974"
+  },
+  "reconstruction": {
+    "rows": 186749,
+    "pool_sha256": "a8aec1fd0439d85163d2ce21d65663f4dac881f14958cb14be70cf2851f687ea"
+  }
+}

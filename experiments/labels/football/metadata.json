@@ -1,0 +1,15 @@
+{
+  "dataset": "football",
+  "admitted_sha256": "6d2acb652696611c668ea48ed88c18cedb9a6816d62cde5930f115ed3a5c0876",
+  "reasoner": "HermiT 1.4.5.519",
+  "scored": {
+    "rows": 567,
+    "entailed": 23,
+    "pool_sha256": "d3a39f4d84ede6c662dc61c1320e36d01dd1ea63a3e12575d28186e906733d90",
+    "positive_ids_sha256": "046fd1f561ea25652dd74cd893f88783639006f366814ecab922063f3093b11d"
+  },
+  "reconstruction": {
+    "rows": 810,
+    "pool_sha256": "968b6b848773c7a3298b89da26115867b3d7b677495733bd620e211c71b5af34"
+  }
+}
